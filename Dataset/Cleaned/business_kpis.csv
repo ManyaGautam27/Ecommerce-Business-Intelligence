@@ -1,0 +1,10 @@
+metric,value
+Total Orders,99441.0
+Delivered Orders,96478.0
+Cancelled Orders,625.0
+Unique Customers,96096.0
+Delivered Item Revenue,13220248.93
+Average Order Value,137.02863792781773
+Late Orders,7826.0
+Late Delivery Percentage,8.111693857667031
+Average Delivery Days,12.558217098051975
